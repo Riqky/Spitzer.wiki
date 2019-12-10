@@ -1,10 +1,10 @@
 # Spitzer wiki
 ## Contents:
 
-* Usage
-* FAQ
-* Adding modules
-* HackDefense
+* [Usage](https://github.com/Riqky/Spitzer/wiki/Usage)
+* [FAQ](https://github.com/Riqky/Spitzer/wiki/FAQ)
+* [Adding modules](https://github.com/Riqky/Spitzer/wiki/Adding-modules)
+* [HackDefense](https://github.com/Riqky/Spitzer/wiki/HackDefense)
 
 
 ## Getting Started
@@ -29,4 +29,4 @@ spitzer
 
 It will show some ASCII-art, and probaly a orange warning about the IP or Interface. You can ignore the warning for now, we'll get to this later.
 For now just type `help`. This will show you a list of the available command's. `help <command>` will give you more info aout the command.
-For even more info per command, see [Usage]()
+For even more info per command, see [Usage](https://github.com/Riqky/Spitzer/wiki/Usage)
