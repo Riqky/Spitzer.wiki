@@ -2,8 +2,6 @@
 
 Spitzer makes use of 'modules' to test systems. Every modules is called reflectively, this makes it very easy to add a module to spitzer..
 
-***
-
 ## Creating the module
 
 First you'll need to create the module to run. Create a python-script with and place it in the install directory of spitzer, or place it in the cloned project and run `setup.sh` when your done. The script will need a method called `exploit` and a list of strings called `category`. 
@@ -16,4 +14,34 @@ Generates lots of noise and might even be able to damage the server, or get a lo
 * heavy
 Just generates a lot of noise.
 * safe
-can always be ran.
+Can always be ran.
+
+The category should be like this in the script:
+```python
+category = ['safe']
+```
+or
+```python
+category = ['heavy']
+```
+
+### Method
+
+The second part of your module is the method that is called in order to start the module:
+
+```python
+def exploit(host, nmap, port):
+```
+
+With the parameters being:
+
+* host
+The ip-address of the target
+* nmap
+A dictionary with the nmap-result for that specific port.
+* port
+The port number to exploit
+
+It is important that these parameters are in this order, else they won't work.
+
+Within the exploit method you can run any tool to scan your target.For classes within spitzer you can use, see the [classes page](https://github.com/Riqky/Spitzer/wiki/Classes)
