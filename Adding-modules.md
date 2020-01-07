@@ -4,7 +4,7 @@ Spitzer makes use of 'modules' to test systems. Every modules is called reflecti
 
 ## Creating the module
 
-First you'll need to create the module to run. Create a python-script with and place it in the install directory of spitzer, or place it in the cloned project and run `setup.sh` when your done. The script will need a method called `exploit` and a list of strings called `category`. 
+First you'll need to create the module to run. Create a python-script with and place it in the install directory of spitzer, or place it in the cloned project and run `setup.sh` when you're done. The script will need a method called `exploit` and a list of strings called `category`. 
 
 ### Category
 
