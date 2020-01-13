@@ -1,0 +1,1 @@
+This project was developed during an internship with [HackDefense](https://hackdefense.com).
