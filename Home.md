@@ -5,6 +5,7 @@
 * [FAQ](https://github.com/Riqky/Spitzer/wiki/FAQ)
 * [Adding modules](https://github.com/Riqky/Spitzer/wiki/Adding-modules)
 * [HackDefense](https://github.com/Riqky/Spitzer/wiki/HackDefense)
+* [Tools](https://github.com/Riqky/Spitzer/wiki/Tools)
 
 
 ## Getting Started
